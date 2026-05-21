@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.next/
+.turbo/
+out/
+
+# Testing
+coverage/
+reports/
+*.lcov
+
+# Logs
+*.log
+npm-debug.log*
+bun-debug.log*
+
+# Env (NUNCA commitar)
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Bun
+bun.lockb
+
+# Stryker
+.stryker-tmp/
+
+# Snapshots (contém .env — NUNCA commitar)
+snapshots/
+snapshots-offsite/
+
+# Secrets / credentials
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+
+# Database dumps locais
+*.sql
+*.dump
+*.pg_dump

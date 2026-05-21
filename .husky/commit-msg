@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+# Husky commit-msg Natos
+# Enforce Conventional Commits
+
+bunx commitlint --edit "$1"
